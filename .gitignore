@@ -1,0 +1,22 @@
+# Секреты
+.env
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Сборка
+build/
+dist/
+*.spec
+
+# Результаты выгрузки
+exports/
+
+# macOS
+.DS_Store
